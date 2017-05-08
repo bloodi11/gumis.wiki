@@ -1,0 +1,6 @@
+Projekt ma na celu stworzenie parsera rysującego wykres funkcji matematycznych. Całość implementacji wykonana w C++, w oparciu o bibliotekę graficzną QT.
+Aplikacja zbudowana będzie z:
+- analizatora składniowego, który będzie miał za zadanie przetworzyć wpisane przez użytkownika wyrażenie na tzw. odwrotną notację Polską z wykorzystaniem stosu (engine),
+- pola wprowadzania działania funkcji (bezpośrednie wejście danych dla analizatora składniowego),
+- przycisku zatwierdzenia,
+- pola wykresu, na którym będzie rysowany wykres (w odpowiednim zakresie),

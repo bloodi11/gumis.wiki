@@ -1,2 +1,0 @@
-Witamy w naszym projekcie parser C++.
-Projekt nasz ma na celu stworzenie analizatora składniowego, który będzie miał za zadanie przetworzyć wpisane przez użytkownika wyrażenie na wykresy (2D lub 3D w zależności od wymiaru). Językiem programistycznym, z którego będziemy korzystali jest C++. Interfejs zostanie wykonany w QT. 
