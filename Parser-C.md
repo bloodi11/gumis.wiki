@@ -5,3 +5,4 @@ Aplikacja zbudowana będzie z:
 - przycisku zatwierdzenia //przycisk wykonawczy :D :D :D ,
 - pola wykresu, na którym będzie rysowany wykres (w odpowiednim zakresie) //bezpośrednie wyjście danych,
 - pole komentarza (opcjonalne) //wyświetlającego informację zwrotną o sukcesie wykonawczym, błędnie wprowadzonej funkcji lub innym błędzie (być może nie wynikającym z winy użytkownika)
+![Planowany układ graficzny](https://zapodaj.net/a5b6bb4076700.jpg.html)
