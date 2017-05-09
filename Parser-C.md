@@ -6,3 +6,4 @@ Aplikacja zbudowana będzie z:
 - pola wykresu, na którym będzie rysowany wykres (w odpowiednim zakresie) //bezpośrednie wyjście danych,
 - pole komentarza (opcjonalne) //wyświetlającego informację zwrotną o sukcesie wykonawczym, błędnie wprowadzonej funkcji lub innym błędzie (być może nie wynikającym z winy użytkownika)
 ![](https://zapodaj.net/202cb4be64fc1.jpg.html)
+<a href=https://zapodaj.net/202cb4be64fc1.jpg.html>par.jpg</a>
