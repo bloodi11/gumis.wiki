@@ -6,7 +6,7 @@ Standardowe:
 
 Funkcyjne:
 - ' liczba^numerpotegi ' potęga
-- ' sqrt(liczba) ' pierwiastek drugiego stopnia, resztę pierwiastków proponuję zostawić funkcji potęgi do ułamków
+- ' liczbasstopienpierwiastka ' (pomiędzy argumentami jest mała litera 's') pierwiastek stopnia określonego
 - ' |liczba| ' wartość bezwzględna (moduł)
 
 Funkcyjne trygonometryczne:
